@@ -1,0 +1,66 @@
+.navbar-left {
+    display: flex;
+	justify-content: center;
+    align-items: center;
+}
+
+.navbar-right {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.navbar{
+	display: flex;
+    justify-content: center;
+    align-items: center;
+	background-color : url("Bandeau Genshin.png");
+}
+
+.nav-links {
+	list-style-type: none;
+    display: flex;
+    gap: 100px;
+    margin: 0;
+	font-size : 50px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    transition: color 0.5s;
+	text-shadow: 
+		0 0 5px white,
+		0 0 10px white,
+		0 0 15px white;
+}
+.hydro:hover {
+    color: #6BA2C2;
+    text-shadow: 0 0 10px #4dc3ff, 0 0 20px #4dc3ff;
+}
+
+header{
+	height: 500px;
+	justify-content: center;
+	text-align : center;
+	color : #8CC8ED;
+	font-size : 150px;
+	text-shadow:
+        -3px -3px 0 black,
+         3px -3px 0 black,
+        -3px  3px 0 black,
+         3px  3px 0 black;
+	
+}
+body{
+	background-image : url("Cours Bastide - Acceuil.jpg");
+	background-repeat : no-repeat ;
+	background-size : cover ;
+	background-position : center ;
+	background-attachment : fixed ;
+}
+
+.musique{
+	display : flex;
+	justify-content: right;
+	margin-left: auto;
+}
